@@ -697,6 +697,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 .social-card:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 var(--cream); }
+.social-github { background: var(--yellow); }
 .social-wechat { background: var(--green); }
 .social-icon {
   flex: none;
