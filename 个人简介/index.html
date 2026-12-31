@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- 声明只使用浅色配色，避免部分手机浏览器/夜间模式把撞色强行反色成脏暗色 -->
+  <meta name="color-scheme" content="only light" />
+  <meta name="theme-color" content="#FFF6E9" />
+  <meta name="darkreader-lock" />
+  <title>林炯业 · 软件工程专业毕业生 / 海报与网页设计</title>
+  <meta name="description" content="辽宁工程技术大学软件工程专业毕业生个人作品集：网页开发与海报设计。" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23FFD52E'/><text x='50' y='72' font-size='64' font-weight='900' text-anchor='middle' fill='%23111'>林</text></svg>" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="回到顶部">
+        <span class="logo-mark">林</span>
+        <span class="logo-name">林炯业</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#home">首页</a>
+        <a href="#about">关于我</a>
+        <a href="#works">作品</a>
+        <a href="#contact" class="btn btn-sm btn-yellow nav-cta">来聊聊 →</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-deco" aria-hidden="true">
+        <span class="deco-circle"></span>
+        <span class="deco-grid"></span>
+        <span class="deco-star star-1">✦</span>
+        <span class="deco-star star-2">✦</span>
+        <span class="deco-zigzag">∿∿∿</span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow reveal"><span class="wave">👋</span> 你好，我是</p>
+          <h1 class="hero-title reveal">
+            <span class="title-line">林<span class="hl hl-blue">炯业</span></span>
+            <span class="title-line title-outline">软件工程专业毕业生</span>
+          </h1>
+          <p class="hero-desc reveal">
+            辽宁工程技术大学 · 软件工程专业。<br />
+            用代码搭网页，也用色块和字做海报——把想法变成看得见的东西。
+          </p>
+          <div class="hero-tags reveal">
+            <span class="tag tag-yellow">网页开发</span>
+            <span class="tag tag-red">海报设计</span>
+            <span class="tag tag-green">UI / 视觉</span>
+          </div>
+          <div class="hero-actions reveal">
+            <a href="#works" class="btn btn-lg btn-dark">看看我的作品 <span class="arrow">↘</span></a>
+            <a href="#contact" class="btn btn-lg btn-outline">联系我</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="avatar-card">
+            <div class="avatar-frame">
+              <img id="avatarImg" src="assets/avatar.jpg" alt="个人头像" width="600" height="800" />
+              <div class="avatar-fallback" id="avatarFallback" hidden>
+                <span>我</span>
+                <small>头像待上传</small>
+              </div>
+            </div>
+            <div class="avatar-label">
+              <span class="avatar-name">林炯业</span>
+              <span class="avatar-role">软件工程 · 2027 届</span>
+            </div>
+            <span class="sticker sticker-top">OPEN TO WORK ✦</span>
+            <span class="sticker sticker-bottom">HTML / CSS / JS</span>
+            <span class="sticker sticker-side">海报 × 网页</span>
+          </div>
+          <span class="hero-badge" aria-hidden="true">✦</span>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="向下滚动">SCROLL ↓</a>
+    </section>
+
+    <!-- 跑马灯 -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>网页开发</span><i>✦</i><span>海报设计</span><i>✦</i><span>UI 设计</span><i>✦</i><span>创意编程</span><i>✦</i><span>排版实验</span><i>✦</i><span>把想法变成看得见的东西</span><i>✦</i>
+        <span>网页开发</span><i>✦</i><span>海报设计</span><i>✦</i><span>UI 设计</span><i>✦</i><span>创意编程</span><i>✦</i><span>排版实验</span><i>✦</i><span>把想法变成看得见的东西</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- 关于我 -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01</span>
+          <h2 class="section-title">关于我 <span class="title-en">ABOUT ME</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-intro reveal">
+            <p class="about-lead">
+              我是<span class="marker marker-yellow">林炯业</span>，一名刚从<span class="marker marker-blue">辽宁工程技术大学</span>软件工程专业走出来的毕业生。
+            </p>
+            <p>
+              写代码的时候，我喜欢把页面做得好看一点；做海报的时候，我又习惯用工程师的方式拆解信息层级。
+              所以我既是开发者，也是设计爱好者——<strong>能写前端，也能独立完成一张海报从概念到成稿。</strong>
+            </p>
+            <p>
+              目前正在寻找前端开发 / 视觉设计相关的工作机会，也欢迎各种有趣的合作与委托。
+            </p>
+            <div class="skills reveal">
+              <h3 class="skills-title">我常用的工具</h3>
+              <ul class="skill-list">
+                <li class="chip chip-cream">HTML5 / CSS3</li>
+                <li class="chip chip-cream">JavaScript</li>
+                <li class="chip chip-cream">Vue / React</li>
+                <li class="chip chip-cream">Figma</li>
+                <li class="chip chip-cream">Photoshop</li>
+                <li class="chip chip-cream">Illustrator</li>
+                <li class="chip chip-cream">Git</li>
+                <li class="chip chip-cream">Python / Java</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-cards reveal">
+            <article class="info-card card-yellow">
+              <span class="info-label">学校</span>
+              <strong>辽宁工程技术大学</strong>
+              <small>Liaoning Technical University</small>
+            </article>
+            <article class="info-card card-blue">
+              <span class="info-label">专业</span>
+              <strong>软件工程</strong>
+              <small>Bachelor of Software Engineering</small>
+            </article>
+            <article class="info-card card-red">
+              <span class="info-label">方向</span>
+              <strong>网页开发 <span class="nowrap">× 海报设计</span></strong>
+              <small>Front-end &amp; Visual Design</small>
+            </article>
+            <article class="info-card card-green">
+              <span class="info-label">状态</span>
+              <strong>寻找工作 / <span class="nowrap">接受合作</span></strong>
+              <small>Open to opportunities</small>
+            </article>
+            <div class="about-arrow" aria-hidden="true">↗</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作品 -->
+    <section class="section works" id="works">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div class="section-head-left">
+            <span class="section-index">02</span>
+            <h2 class="section-title">精选作品 <span class="title-en">SELECTED WORKS</span></h2>
+          </div>
+          <p class="section-note">海报与网页，点击卡片查看详情 →</p>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="作品分类">
+          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">全部 <span class="count">06</span></button>
+          <button class="filter-btn" data-filter="poster" role="tab" aria-selected="false">海报设计 <span class="count">03</span></button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">网页作品 <span class="count">03</span></button>
+        </div>
+
+        <div class="works-grid" id="worksGrid">
+          <!-- 作品卡片由 js/main.js 根据 WORKS 数据自动生成 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-inner">
+          <div class="contact-head reveal">
+            <span class="section-index light">03</span>
+            <h2 class="contact-title">
+              一起做点<br /><span class="contact-title-hl">有趣的事</span>？
+            </h2>
+            <p class="contact-sub">
+              工作机会、项目合作、海报委托，或者只是想打个招呼——都欢迎给我发消息，我会尽快回复。
+            </p>
+          </div>
+          <div class="contact-actions reveal">
+            <div class="contact-mail">
+              <span class="contact-mail-label">邮箱</span>
+              <span class="contact-mail-addr" id="emailLink">3128431416@qq.com</span>
+              <button class="btn btn-sm btn-yellow" id="copyEmail" type="button" data-email="3128431416@qq.com">复制邮箱</button>
+            </div>
+            <div class="contact-socials">
+              <a class="social-card social-wechat" href="#contact" data-noop>
+                <span class="social-icon">微</span>
+                <span class="social-text"><small>微信</small><strong>ljy3128431416</strong></span>
+                <span class="social-arrow">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-marquee" aria-hidden="true">
+        <div class="contact-marquee-track">
+          <span>LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦&nbsp;</span>
+          <span>LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦ LET'S TALK ✦ 合作愉快 ✦&nbsp;</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> 林炯业 · 保留所有权利</p>
+      <a href="#home" class="to-top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <!-- 作品详情弹窗 -->
+  <div class="modal" id="workModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="document">
+      <button class="modal-close" type="button" aria-label="关闭弹窗" data-close>✕</button>
+      <div class="modal-media" id="modalMedia">
+        <img id="modalImg" src="" alt="" decoding="async" />
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span class="modal-cat" id="modalCat"></span>
+          <span class="modal-year" id="modalYear"></span>
+        </div>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <dl class="modal-facts">
+          <div><dt>角色</dt><dd id="modalRole"></dd></div>
+          <div><dt>工具</dt><dd id="modalTools"></dd></div>
+        </dl>
+        <ul class="modal-tags" id="modalTags"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

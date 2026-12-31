@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <rect width="800" height="1000" fill="#FF4B2B"/>
+  <rect x="40" y="40" width="720" height="920" fill="none" stroke="#111" stroke-width="8"/>
+  <circle cx="400" cy="430" r="230" fill="#FFF6E9" stroke="#111" stroke-width="10"/>
+  <circle cx="400" cy="430" r="130" fill="#2D5BFF" stroke="#111" stroke-width="10"/>
+  <circle cx="400" cy="430" r="46" fill="#111"/>
+  <circle cx="462" cy="372" r="18" fill="#FFF6E9"/>
+  <polygon points="640,150 760,360 520,360" fill="#FFD52E" stroke="#111" stroke-width="8"/>
+  <text x="80" y="150" font-size="72" font-weight="900" fill="#111">看见</text>
+  <text x="80" y="235" font-size="72" font-weight="900" fill="#FFF6E9">日常</text>
+  <g transform="rotate(-6 180 820)">
+    <rect x="70" y="760" width="420" height="110" fill="#111"/>
+    <text x="100" y="832" font-size="44" font-weight="900" fill="#FFD52E">校园摄影展</text>
+  </g>
+  <text x="80" y="925" font-size="28" font-weight="700" fill="#111">10.15 — 10.30 · 图书馆一层展厅</text>
+</svg>
