@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <rect width="800" height="600" fill="#111"/>
+  <g transform="translate(50 50)">
+    <rect width="700" height="500" rx="18" fill="#1B1B2F" stroke="#B8FF3C" stroke-width="5"/>
+    <rect x="0" y="0" width="700" height="54" rx="18" fill="#B8FF3C"/>
+    <circle cx="34" cy="27" r="9" fill="#111"/>
+    <circle cx="62" cy="27" r="9" fill="#111"/>
+    <circle cx="90" cy="27" r="9" fill="#111"/>
+    <text x="350" y="34" font-size="18" font-weight="900" text-anchor="middle" fill="#111">校园数据看板 · Dashboard</text>
+    <g transform="translate(30 84)">
+      <rect width="300" height="170" rx="12" fill="#2D5BFF" stroke="#111" stroke-width="5"/>
+      <text x="24" y="46" font-size="18" font-weight="700" fill="#FFF6E9">本周访问量</text>
+      <text x="24" y="106" font-size="56" font-weight="900" fill="#FFD52E">12,480</text>
+      <text x="24" y="146" font-size="18" font-weight="700" fill="#B8FF3C">▲ 23.5% 较上周</text>
+      <g transform="translate(325 0)">
+        <rect width="310" height="170" rx="12" fill="#FFD52E" stroke="#111" stroke-width="5"/>
+        <text x="24" y="46" font-size="18" font-weight="700" fill="#111">活跃用户</text>
+        <text x="24" y="106" font-size="56" font-weight="900" fill="#111">3,206</text>
+        <g transform="translate(200 110)" fill="none" stroke-width="20">
+          <circle r="42" stroke="#FFF6E9"/>
+          <circle r="42" stroke="#FF4B2B" stroke-dasharray="185 264" stroke-linecap="round" transform="rotate(-90)"/>
+        </g>
+      </g>
+      <g transform="translate(0 195)">
+        <rect width="410" height="190" rx="12" fill="#23233F" stroke="#555" stroke-width="3"/>
+        <text x="24" y="38" font-size="18" font-weight="700" fill="#FFF6E9">近 7 日趋势</text>
+        <g fill="#B8FF3C">
+          <rect x="30" y="130" width="34" height="40" rx="4"/>
+          <rect x="84" y="110" width="34" height="60" rx="4"/>
+          <rect x="138" y="122" width="34" height="48" rx="4" fill="#2D5BFF"/>
+          <rect x="192" y="86" width="34" height="84" rx="4"/>
+          <rect x="246" y="66" width="34" height="104" rx="4" fill="#FF4B2B"/>
+          <rect x="300" y="92" width="34" height="78" rx="4"/>
+          <rect x="354" y="48" width="34" height="122" rx="4" fill="#FFD52E"/>
+        </g>
+      </g>
+      <g transform="translate(435 195)">
+        <rect width="200" height="190" rx="12" fill="#23233F" stroke="#555" stroke-width="3"/>
+        <text x="22" y="38" font-size="18" font-weight="700" fill="#FFF6E9">热门板块</text>
+        <g font-size="15" font-weight="700" fill="#FFF6E9">
+          <text x="22" y="78">学习资料</text>
+          <text x="180" y="78" text-anchor="end">86%</text>
+          <text x="22" y="116">二手交易</text>
+          <text x="180" y="116" text-anchor="end">72%</text>
+          <text x="22" y="154">社团活动</text>
+          <text x="180" y="154" text-anchor="end">58%</text>
+        </g>
+        <g transform="translate(22 88)" fill="#2D5BFF"><rect width="120" height="8" rx="4"/></g>
+        <g transform="translate(22 126)" fill="#FF4B2B"><rect width="100" height="8" rx="4"/></g>
+        <g transform="translate(22 164)" fill="#FFD52E"><rect width="80" height="8" rx="4"/></g>
+      </g>
+    </g>
+  </g>
+</svg>
